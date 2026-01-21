@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Zenjob Automation</string>
+    <string name="accessibility_service_description">This service helps automate job applications by clicking apply buttons when job notifications are received.</string>
+</resources>
